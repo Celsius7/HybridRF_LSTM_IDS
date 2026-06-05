@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,FPR,FNR,Train Time
+Random Forest,0.9999,0.9999,0.9999,0.9999,1.0,0.0,0.0001,76.82s
+LSTM,0.9636,0.9639,0.9636,0.9636,0.9969,0.012,0.0391,50.44min
+Hybrid Ensemble,0.0,0.0,0.0,0.0,1.0,0.3347,1.0,N/A
